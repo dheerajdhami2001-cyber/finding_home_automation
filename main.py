@@ -51,15 +51,12 @@ for i in range(len(address_of_building)):
     all_inputs = driver.find_elements(By.CSS_SELECTOR, "input.whsOnd.zHQkBf")
 
     address_of_property = all_inputs[0]
-    address_of_property.clear()
     address_of_property.send_keys(address_of_building[i])
 
     price_per_month = all_inputs[1]
-    price_per_month.clear()
     price_per_month.send_keys(rent_price[i])
 
     link_of_property = all_inputs[2]
-    link_of_property.clear()
     link_of_property.send_keys(address_links[i])
 
     submit_button = driver.find_element(By.CSS_SELECTOR, "span.NPEfkd.RveJvd.snByac")
